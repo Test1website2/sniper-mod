@@ -1,0 +1,441 @@
+{
+ "model": {
+  "type": "minecraft:range_dispatch",
+  "property": "minecraft:custom_model_data",
+  "index": 0,
+  "entries": [
+   {
+    "threshold": 0.0,
+    "model": {
+     "type": "minecraft:model",
+     "model": "neonsniper:item/sniper_rifle/f000"
+    }
+   },
+   {
+    "threshold": 1.0,
+    "model": {
+     "type": "minecraft:model",
+     "model": "neonsniper:item/sniper_rifle/f001"
+    }
+   },
+   {
+    "threshold": 2.0,
+    "model": {
+     "type": "minecraft:model",
+     "model": "neonsniper:item/sniper_rifle/f002"
+    }
+   },
+   {
+    "threshold": 3.0,
+    "model": {
+     "type": "minecraft:model",
+     "model": "neonsniper:item/sniper_rifle/f003"
+    }
+   },
+   {
+    "threshold": 4.0,
+    "model": {
+     "type": "minecraft:model",
+     "model": "neonsniper:item/sniper_rifle/f004"
+    }
+   },
+   {
+    "threshold": 5.0,
+    "model": {
+     "type": "minecraft:model",
+     "model": "neonsniper:item/sniper_rifle/f005"
+    }
+   },
+   {
+    "threshold": 6.0,
+    "model": {
+     "type": "minecraft:model",
+     "model": "neonsniper:item/sniper_rifle/f006"
+    }
+   },
+   {
+    "threshold": 7.0,
+    "model": {
+     "type": "minecraft:model",
+     "model": "neonsniper:item/sniper_rifle/f007"
+    }
+   },
+   {
+    "threshold": 8.0,
+    "model": {
+     "type": "minecraft:model",
+     "model": "neonsniper:item/sniper_rifle/f008"
+    }
+   },
+   {
+    "threshold": 9.0,
+    "model": {
+     "type": "minecraft:model",
+     "model": "neonsniper:item/sniper_rifle/f009"
+    }
+   },
+   {
+    "threshold": 10.0,
+    "model": {
+     "type": "minecraft:model",
+     "model": "neonsniper:item/sniper_rifle/f010"
+    }
+   },
+   {
+    "threshold": 11.0,
+    "model": {
+     "type": "minecraft:model",
+     "model": "neonsniper:item/sniper_rifle/f011"
+    }
+   },
+   {
+    "threshold": 12.0,
+    "model": {
+     "type": "minecraft:model",
+     "model": "neonsniper:item/sniper_rifle/f012"
+    }
+   },
+   {
+    "threshold": 13.0,
+    "model": {
+     "type": "minecraft:model",
+     "model": "neonsniper:item/sniper_rifle/f013"
+    }
+   },
+   {
+    "threshold": 14.0,
+    "model": {
+     "type": "minecraft:model",
+     "model": "neonsniper:item/sniper_rifle/f014"
+    }
+   },
+   {
+    "threshold": 15.0,
+    "model": {
+     "type": "minecraft:model",
+     "model": "neonsniper:item/sniper_rifle/f015"
+    }
+   },
+   {
+    "threshold": 16.0,
+    "model": {
+     "type": "minecraft:model",
+     "model": "neonsniper:item/sniper_rifle/f016"
+    }
+   },
+   {
+    "threshold": 17.0,
+    "model": {
+     "type": "minecraft:model",
+     "model": "neonsniper:item/sniper_rifle/f000"
+    }
+   },
+   {
+    "threshold": 20.0,
+    "model": {
+     "type": "minecraft:model",
+     "model": "neonsniper:item/sniper_rifle/f020"
+    }
+   },
+   {
+    "threshold": 21.0,
+    "model": {
+     "type": "minecraft:model",
+     "model": "neonsniper:item/sniper_rifle/f021"
+    }
+   },
+   {
+    "threshold": 22.0,
+    "model": {
+     "type": "minecraft:model",
+     "model": "neonsniper:item/sniper_rifle/f022"
+    }
+   },
+   {
+    "threshold": 23.0,
+    "model": {
+     "type": "minecraft:model",
+     "model": "neonsniper:item/sniper_rifle/f023"
+    }
+   },
+   {
+    "threshold": 24.0,
+    "model": {
+     "type": "minecraft:model",
+     "model": "neonsniper:item/sniper_rifle/f024"
+    }
+   },
+   {
+    "threshold": 25.0,
+    "model": {
+     "type": "minecraft:model",
+     "model": "neonsniper:item/sniper_rifle/f025"
+    }
+   },
+   {
+    "threshold": 26.0,
+    "model": {
+     "type": "minecraft:model",
+     "model": "neonsniper:item/sniper_rifle/f026"
+    }
+   },
+   {
+    "threshold": 27.0,
+    "model": {
+     "type": "minecraft:model",
+     "model": "neonsniper:item/sniper_rifle/f027"
+    }
+   },
+   {
+    "threshold": 28.0,
+    "model": {
+     "type": "minecraft:model",
+     "model": "neonsniper:item/sniper_rifle/f028"
+    }
+   },
+   {
+    "threshold": 29.0,
+    "model": {
+     "type": "minecraft:model",
+     "model": "neonsniper:item/sniper_rifle/f029"
+    }
+   },
+   {
+    "threshold": 30.0,
+    "model": {
+     "type": "minecraft:model",
+     "model": "neonsniper:item/sniper_rifle/f030"
+    }
+   },
+   {
+    "threshold": 31.0,
+    "model": {
+     "type": "minecraft:model",
+     "model": "neonsniper:item/sniper_rifle/f031"
+    }
+   },
+   {
+    "threshold": 32.0,
+    "model": {
+     "type": "minecraft:model",
+     "model": "neonsniper:item/sniper_rifle/f032"
+    }
+   },
+   {
+    "threshold": 33.0,
+    "model": {
+     "type": "minecraft:model",
+     "model": "neonsniper:item/sniper_rifle/f033"
+    }
+   },
+   {
+    "threshold": 34.0,
+    "model": {
+     "type": "minecraft:model",
+     "model": "neonsniper:item/sniper_rifle/f034"
+    }
+   },
+   {
+    "threshold": 35.0,
+    "model": {
+     "type": "minecraft:model",
+     "model": "neonsniper:item/sniper_rifle/f035"
+    }
+   },
+   {
+    "threshold": 36.0,
+    "model": {
+     "type": "minecraft:model",
+     "model": "neonsniper:item/sniper_rifle/f036"
+    }
+   },
+   {
+    "threshold": 37.0,
+    "model": {
+     "type": "minecraft:model",
+     "model": "neonsniper:item/sniper_rifle/f037"
+    }
+   },
+   {
+    "threshold": 38.0,
+    "model": {
+     "type": "minecraft:model",
+     "model": "neonsniper:item/sniper_rifle/f038"
+    }
+   },
+   {
+    "threshold": 39.0,
+    "model": {
+     "type": "minecraft:model",
+     "model": "neonsniper:item/sniper_rifle/f039"
+    }
+   },
+   {
+    "threshold": 40.0,
+    "model": {
+     "type": "minecraft:model",
+     "model": "neonsniper:item/sniper_rifle/f040"
+    }
+   },
+   {
+    "threshold": 41.0,
+    "model": {
+     "type": "minecraft:model",
+     "model": "neonsniper:item/sniper_rifle/f041"
+    }
+   },
+   {
+    "threshold": 42.0,
+    "model": {
+     "type": "minecraft:model",
+     "model": "neonsniper:item/sniper_rifle/f042"
+    }
+   },
+   {
+    "threshold": 43.0,
+    "model": {
+     "type": "minecraft:model",
+     "model": "neonsniper:item/sniper_rifle/f043"
+    }
+   },
+   {
+    "threshold": 44.0,
+    "model": {
+     "type": "minecraft:model",
+     "model": "neonsniper:item/sniper_rifle/f044"
+    }
+   },
+   {
+    "threshold": 45.0,
+    "model": {
+     "type": "minecraft:model",
+     "model": "neonsniper:item/sniper_rifle/f045"
+    }
+   },
+   {
+    "threshold": 46.0,
+    "model": {
+     "type": "minecraft:model",
+     "model": "neonsniper:item/sniper_rifle/f046"
+    }
+   },
+   {
+    "threshold": 47.0,
+    "model": {
+     "type": "minecraft:model",
+     "model": "neonsniper:item/sniper_rifle/f047"
+    }
+   },
+   {
+    "threshold": 48.0,
+    "model": {
+     "type": "minecraft:model",
+     "model": "neonsniper:item/sniper_rifle/f000"
+    }
+   },
+   {
+    "threshold": 60.0,
+    "model": {
+     "type": "minecraft:model",
+     "model": "neonsniper:item/sniper_rifle/f060"
+    }
+   },
+   {
+    "threshold": 61.0,
+    "model": {
+     "type": "minecraft:model",
+     "model": "neonsniper:item/sniper_rifle/f061"
+    }
+   },
+   {
+    "threshold": 62.0,
+    "model": {
+     "type": "minecraft:model",
+     "model": "neonsniper:item/sniper_rifle/f062"
+    }
+   },
+   {
+    "threshold": 63.0,
+    "model": {
+     "type": "minecraft:model",
+     "model": "neonsniper:item/sniper_rifle/f063"
+    }
+   },
+   {
+    "threshold": 64.0,
+    "model": {
+     "type": "minecraft:model",
+     "model": "neonsniper:item/sniper_rifle/f000"
+    }
+   },
+   {
+    "threshold": 80.0,
+    "model": {
+     "type": "minecraft:model",
+     "model": "neonsniper:item/sniper_rifle/f080"
+    }
+   },
+   {
+    "threshold": 81.0,
+    "model": {
+     "type": "minecraft:model",
+     "model": "neonsniper:item/sniper_rifle/f081"
+    }
+   },
+   {
+    "threshold": 82.0,
+    "model": {
+     "type": "minecraft:model",
+     "model": "neonsniper:item/sniper_rifle/f082"
+    }
+   },
+   {
+    "threshold": 83.0,
+    "model": {
+     "type": "minecraft:model",
+     "model": "neonsniper:item/sniper_rifle/f083"
+    }
+   },
+   {
+    "threshold": 84.0,
+    "model": {
+     "type": "minecraft:model",
+     "model": "neonsniper:item/sniper_rifle/f084"
+    }
+   },
+   {
+    "threshold": 85.0,
+    "model": {
+     "type": "minecraft:select",
+     "property": "minecraft:display_context",
+     "cases": [
+      {
+       "when": [
+        "firstperson_righthand",
+        "firstperson_lefthand"
+       ],
+       "model": {
+        "type": "minecraft:empty"
+       }
+      }
+     ],
+     "fallback": {
+      "type": "minecraft:model",
+      "model": "neonsniper:item/sniper_rifle/f000"
+     }
+    }
+   },
+   {
+    "threshold": 86.0,
+    "model": {
+     "type": "minecraft:model",
+     "model": "neonsniper:item/sniper_rifle/f000"
+    }
+   }
+  ],
+  "fallback": {
+   "type": "minecraft:model",
+   "model": "neonsniper:item/sniper_rifle/f000"
+  }
+ }
+}

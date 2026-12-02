@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "neonsniper",
+  "version": "${version}",
+  "name": "Neon Sniper",
+  "description": "A creative-only, suppressed neon-blue sniper rifle with a real zoom scope, animated reloads, fast long-range bullets with a blue tracer, prone/crawl and a far-away scope glint.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.neonsniper.NeonSniperMod"],
+    "client": ["com.neonsniper.client.NeonSniperClient"]
+  },
+  "mixins": ["neonsniper.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

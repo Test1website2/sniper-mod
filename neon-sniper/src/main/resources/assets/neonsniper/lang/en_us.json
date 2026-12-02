@@ -1,0 +1,9 @@
+{
+  "item.neonsniper.sniper_rifle": "NS-700 Neon Sniper",
+  "itemGroup.neonsniper": "Neon Sniper",
+  "key.category.neonsniper.controls": "Neon Sniper",
+  "key.neonsniper.reload": "Reload Sniper",
+  "key.neonsniper.prone": "Prone / Crawl",
+  "key.neonsniper.zoom_in": "Scope Zoom In",
+  "key.neonsniper.zoom_out": "Scope Zoom Out"
+}
